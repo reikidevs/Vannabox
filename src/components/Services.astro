@@ -3,128 +3,120 @@
 const services = [
   {
     type: "shipping",
-    iconBg: "bg-blue-100 dark:bg-blue-900/60",
-    iconColor: "text-blue-600 dark:text-blue-400",
-    title: "Pengiriman Cepat",
-    desc: "Pengiriman same day untuk area Tegal dan sekitarnya, menjaga kesegaran udang hingga sampai ke tangan Anda."
+    iconBg: "bg-blue-100 dark:bg-blue-900/50",
+    iconColor: "text-blue-700 dark:text-blue-400",
+    title: "Batch Kirim Terjadwal",
+    desc: "Satu rute mengantar beberapa pesanan sekaligus di Tegal, Slawi, dan Brebes agar ongkir tetap ringan."
   },
   {
     type: "cold",
-    iconBg: "bg-emerald-100 dark:bg-emerald-900/60",
-    iconColor: "text-emerald-600 dark:text-emerald-400",
-    title: "Cold Chain Terpadu",
-    desc: "Sistem rantai dingin terjaga dari tambak, proses sortir, pengemasan thinwall ber-es, hingga freezer dan pengiriman."
+    iconBg: "bg-emerald-100 dark:bg-emerald-900/50",
+    iconColor: "text-emerald-700 dark:text-emerald-400",
+    title: "Rantai Dingin Es Kristal",
+    desc: "Udang disortir lalu langsung dikemas dalam kotak thinwall kedap udara bersama es kristal selama pengiriman."
   },
   {
     type: "handshake",
-    iconBg: "bg-amber-100 dark:bg-amber-900/60",
-    iconColor: "text-amber-600 dark:text-amber-400",
-    title: "Konsultasi Gratis",
-    desc: "Konsultasi gratis untuk pemilihan ukuran udang (size), estimasi kebutuhan katering, dan penyesuaian anggaran Anda."
+    iconBg: "bg-amber-100 dark:bg-amber-900/50",
+    iconColor: "text-amber-700 dark:text-amber-400",
+    title: "Fleksibel Ecer & Grosir",
+    desc: "Bisa pesan 1 box untuk uji coba dapur rumah, paket hemat mingguan, atau suplai rutin usaha kuliner."
   },
   {
     type: "guarantee",
-    iconBg: "bg-purple-100 dark:bg-purple-900/60",
-    iconColor: "text-purple-600 dark:text-purple-400",
-    title: "Garansi Mutu Segar",
-    desc: "Garansi penggantian produk jika udang yang diterima tidak memenuhi standar kesegaran prima kami."
+    iconBg: "bg-primary-100 dark:bg-primary-900/50",
+    iconColor: "text-primary-700 dark:text-primary-400",
+    title: "Porsi Transparan",
+    desc: "Berat bersih (±220g) dan estimasi size (~70 ekor/kg) ditulis jelas sejak awal tanpa tebak-tebakan."
   }
 ];
 ---
 
-<section id="services" class="py-20 bg-white dark:bg-gray-800 transition-colors">
+<section id="services" class="py-16 md:py-24 bg-white dark:bg-gray-900">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="text-center mb-16">
-      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
-        Layanan & Komitmen <span class="text-primary-600 dark:text-primary-400">Mutu</span>
+    <div class="max-w-3xl mx-auto text-center mb-14">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white tracking-tight mb-4">
+        Layanan & Standar Penanganan
       </h2>
-      <p class="text-lg md:text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto leading-relaxed">
-        Kami memastikan setiap gram udang yang Anda nikmati diproses dengan higienis dan standar rantai dingin ketat untuk menjaga cita rasa manis alami udang Tegal.
+      <p class="text-base md:text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
+        Udang cepat menurun kesegarannya bila suhu tidak terjaga. Setiap box ditangani rapi dari sortir tambak hingga siap masuk freezer Anda.
       </p>
     </div>
-    
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
       {services.map((service) => (
-        <div class="text-center group bg-gray-50 dark:bg-gray-700/40 p-8 rounded-2xl hover:shadow-lg transition-all border border-gray-100 dark:border-gray-700/50">
-          <div class={`${service.iconBg} w-20 h-20 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform shadow-sm`}>
+        <div class="bg-gray-50 dark:bg-gray-800/60 p-6 rounded-2xl border border-gray-200 dark:border-gray-700">
+          <div class={`${service.iconBg} w-12 h-12 rounded-xl flex items-center justify-center mb-5`}>
             {service.type === 'shipping' && (
-              <svg class={`w-9 h-9 ${service.iconColor}`} fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <svg class={`w-6 h-6 ${service.iconColor}`} fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0" />
               </svg>
             )}
             {service.type === 'cold' && (
-              <svg class={`w-9 h-9 ${service.iconColor}`} fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <svg class={`w-6 h-6 ${service.iconColor}`} fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m0-18l3 3m-3-3l-3 3m0 12l3 3m0 0l3-3m6-9H3m18 0l-3 3m3-3l-3-3M6 9l-3 3m0 0l3 3m11.364-7.364l-12.728 12.728m0-12.728l12.728 12.728" />
               </svg>
             )}
             {service.type === 'handshake' && (
-              <svg class={`w-9 h-9 ${service.iconColor}`} fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+              <svg class={`w-6 h-6 ${service.iconColor}`} fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
             )}
             {service.type === 'guarantee' && (
-              <svg class={`w-9 h-9 ${service.iconColor}`} fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <svg class={`w-6 h-6 ${service.iconColor}`} fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
               </svg>
             )}
           </div>
-          <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-4">{service.title}</h3>
+          <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">{service.title}</h3>
           <p class="text-sm md:text-base text-gray-600 dark:text-gray-300 leading-relaxed">{service.desc}</p>
         </div>
       ))}
     </div>
 
-    <!-- Cold Chain Feature Showcase with Real Photo -->
-    <div class="bg-gray-50 dark:bg-gray-900 rounded-3xl p-8 md:p-12 border border-gray-200 dark:border-gray-700 overflow-hidden">
-      <div class="grid lg:grid-cols-2 gap-10 items-center">
-        <div>
-          <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-secondary-100 dark:bg-secondary-900/60 text-secondary-700 dark:text-secondary-300 font-semibold text-sm mb-4">
-            <svg class="w-4 h-4 text-secondary-600 dark:text-secondary-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-            </svg>
-            <span>Teknologi Penyimpanan Higienis</span>
-          </div>
+    <div class="bg-gray-50 dark:bg-gray-800/40 rounded-2xl p-6 md:p-10 border border-gray-200 dark:border-gray-700">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div class="lg:col-span-6">
           <h3 class="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-4 leading-tight">
-            Standar Rantai Dingin Vannabox: Mengunci Kesegaran Sejak Panen
+            Penyimpanan Dingin Teratur di Setiap Box
           </h3>
           <p class="text-base text-gray-600 dark:text-gray-300 mb-6 leading-relaxed">
-            Udang adalah komoditas bernilai tinggi yang sensitif terhadap suhu. Oleh karena itu, Vannabox menerapkan kemasan kotak plastik thinwall kedap udara bersuhu dingin terkendali, sehingga tekstur daging tetap padat, kenyal, dan tidak berbau amis ketika sampai di tangan konsumen.
+            Setiap kotak plastik thinwall disusun rapi bersama es kristal bersih sebelum dikirim maupun disimpan sementara di freezer suhu terkendali. Hasilnya mudah ditumpuk di kulkas rumah tangga maupun dapur usaha.
           </p>
 
-          <ul class="space-y-3.5 text-sm md:text-base text-gray-700 dark:text-gray-200">
-            <li class="flex items-start">
-              <svg class="w-5 h-5 text-secondary-500 mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+          <ul class="space-y-3 text-sm md:text-base text-gray-700 dark:text-gray-200">
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-secondary-600 dark:text-secondary-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
               </svg>
-              <span><strong>Kemasan Thinwall Rapat:</strong> Mencegah kontaminasi udara dan memudahkan penataan di freezer rumah tangga maupun restoran.</span>
+              <span>Wadah thinwall rapat membantu mencegah bau menyebar di dalam kulkas.</span>
             </li>
-            <li class="flex items-start">
-              <svg class="w-5 h-5 text-secondary-500 mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-secondary-600 dark:text-secondary-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
               </svg>
-              <span><strong>Lapisan Es Kristal Bersih:</strong> Menjaga hidrasi alami udang tanpa merusak tekstur kulit dan daging.</span>
+              <span>Lapisan es kristal bersih menjaga kelembapan kulit dan tekstur daging udang.</span>
             </li>
-            <li class="flex items-start">
-              <svg class="w-5 h-5 text-secondary-500 mt-1 mr-3 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <li class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-secondary-600 dark:text-secondary-400 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
               </svg>
-              <span><strong>Penyimpanan Freezer Terkontrol:</strong> Siap disimpan lama sebagai stok makanan beku higienis keluarga Anda.</span>
+              <span>Siap disimpan sebagai stok lauk praktis atau langsung dimasak begitu tiba.</span>
             </li>
           </ul>
         </div>
 
-        <div class="relative">
-          <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white dark:border-gray-800">
-            <img 
-              src="/images/cold-chain-storage.jpg" 
-              alt="Penyimpanan Kotak Udang Vannabox di Freezer Suhu Terkontrol" 
-              class="w-full h-80 md:h-96 object-cover hover:scale-105 transition-transform duration-500"
-              loading="lazy"
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl overflow-hidden border border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900">
+            <img
+              src="/images/cold-chain-storage.jpg"
+              alt="Penyimpanan Kotak Udang Vannabox di Freezer Suhu Terkontrol"
+              class="w-full aspect-[4/3] object-cover"
             />
-          </div>
-          <div class="absolute -bottom-4 -right-4 bg-primary-600 text-white px-5 py-3 rounded-2xl shadow-xl hidden sm:block">
-            <div class="text-xs uppercase font-bold tracking-wider opacity-80">Standar Vannabox</div>
-            <div class="text-base font-bold">100% Higienis & Segar</div>
+            <div class="px-5 py-3.5 border-t border-gray-200 dark:border-gray-700 flex items-center justify-between gap-4">
+              <span class="text-sm font-semibold text-gray-900 dark:text-white">Kemasan Thinwall + Es Kristal</span>
+              <span class="text-sm text-gray-600 dark:text-gray-300 whitespace-nowrap">Penyimpanan Freezer</span>
+            </div>
           </div>
         </div>
       </div>

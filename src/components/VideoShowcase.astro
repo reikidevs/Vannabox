@@ -1,0 +1,75 @@
+---
+// src/components/VideoShowcase.astro
+---
+
+<section id="video" class="py-16 md:py-24 bg-gray-50 dark:bg-gray-950 border-b border-gray-200 dark:border-gray-800 scroll-mt-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <!-- Vertical 9:16 Video Player -->
+      <div class="lg:col-span-5 flex justify-center">
+        <div class="w-full max-w-[320px] rounded-2xl overflow-hidden bg-gray-900 border border-gray-200 dark:border-gray-800 shadow-xl">
+          <video
+            class="w-full aspect-[9/16] object-cover block"
+            controls
+            playsinline
+            preload="metadata"
+            poster="/images/poster-panen-vannabox.jpg"
+          >
+            <source src="/videos/panen-vannabox.mp4" type="video/mp4" />
+            Browser Anda belum mendukung pemutaran video HTML5.
+          </video>
+        </div>
+      </div>
+
+      <!-- Editorial Story -->
+      <div class="lg:col-span-7">
+        <span class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-white dark:bg-gray-900 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700 text-sm font-medium mb-4">
+          Dokumentasi Panen • Vannabox x Reikidevs
+        </span>
+
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white tracking-tight leading-tight mb-4">
+          Lihat langsung kondisi panen tambak sebelum masuk box.
+        </h2>
+
+        <p class="text-base md:text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-8 max-w-2xl">
+          Video ini merekam proses panen udang vaname dari tambak di Tegal hingga proses sortir ke keranjang. Tujuannya sederhana: pembeli tahu persis asal barang dan kesegaran udang yang dipesan.
+        </p>
+
+        <div class="space-y-4 mb-8">
+          <div class="flex items-start gap-4 p-4 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+            <span class="text-sm font-bold text-primary-700 dark:text-primary-400 bg-primary-50 dark:bg-primary-900/40 px-2.5 py-1 rounded-md whitespace-nowrap flex-shrink-0">00:00</span>
+            <div>
+              <h3 class="text-base font-semibold text-gray-900 dark:text-white">Pembukaan & Identitas Panen</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mt-0.5">Pengenalan batch panen segar langsung dari tambak Tegal.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-4 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+            <span class="text-sm font-bold text-primary-700 dark:text-primary-400 bg-primary-50 dark:bg-primary-900/40 px-2.5 py-1 rounded-md whitespace-nowrap flex-shrink-0">00:02</span>
+            <div>
+              <h3 class="text-base font-semibold text-gray-900 dark:text-white">Panen Tambak & Sortir Keranjang</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mt-0.5">Pengambilan udang vaname ukuran seragam untuk kebutuhan rumah tangga, kiloan, dan pasokan usaha.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 p-4 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800">
+            <span class="text-sm font-bold text-primary-700 dark:text-primary-400 bg-primary-50 dark:bg-primary-900/40 px-2.5 py-1 rounded-md whitespace-nowrap flex-shrink-0">00:33</span>
+            <div>
+              <h3 class="text-base font-semibold text-gray-900 dark:text-white">Informasi Pemesanan & Partner Digital</h3>
+              <p class="text-sm text-gray-600 dark:text-gray-300 mt-0.5">Ringkasan layanan Vannabox (vannabox.id) bersama dukungan digital Reikidevs (reikidevs.com).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-3.5">
+          <a href="#ongkir" class="inline-flex items-center justify-center px-6 py-3 bg-primary-600 hover:bg-primary-700 text-white font-semibold rounded-xl transition-colors text-base whitespace-nowrap">
+            Cek Paket & Ongkir
+          </a>
+          <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 border border-gray-300 dark:border-gray-700 hover:bg-gray-100 dark:hover:bg-gray-800 text-gray-800 dark:text-gray-200 font-semibold rounded-xl transition-colors text-base whitespace-nowrap">
+            Siapkan Format Pesanan
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
